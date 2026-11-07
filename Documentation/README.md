@@ -19,7 +19,7 @@ Parts:
 * Assembled PCB including QCC3008 - QCC3008 on module can be brought on aliexpress, search for BTM308
 * Lithium battery (see below what to choose)
 * 6mm Microphone capsule
-* DT 770 headphones
+* DT-770 Pro headphones
 * 26AWG / 0,15mm^2 Wire
 
 
@@ -91,6 +91,7 @@ The left Earcup should now be completely free.
 Keep all the parts safe except for the Audio input wire. It can be discarded as its not needed anymore.
 
 ## Cup modifications
+###### Attention! The injection moulded parts of older headphones seem to be slightly different and include some plastic bosses, so far it lookes like my PCB fits older versions as well, but you might need to cut these bosses on these older versions.
 
 Attach the printed drill guide by sliding it into the bottom hole (the one where the audio cable used to be).
 

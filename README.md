@@ -44,12 +44,6 @@ Have fun building!
 If you need any assistance or have issue just send me an eMail [farbe.schwarz@gmx.de](mailto:farbe.schwarz@gmx.de) or leave a github issue.
 
 
-### Disclaimer
-
-This project is an independent modification for Beyerdynamic headphones and is not affiliated with, endorsed by, or sponsored by Beyerdynamic
-This project involves modification of electronic equipment. The author provides the hardware designs, firmware and documentation "AS IS", without warranty of any kind.
-The author assumes no responsibility for damage to headphones, batteries, electronic components, personal property or persons resulting from the use, modification, manufacture or installation of this project.
-Use and modification of the project is entirely at the your own risk.
 
 ## Why the full firmware is not included
 
@@ -67,7 +61,26 @@ It sadly has some known issues:
 - **Delay switching Multipoint.** Switching connected devices takes a while.
 - **LED inconsistency** LED state display sometimes buggy because original firmware does not reset timers right.
 
-### License
+## Limitations 
+###### Regardless of firmware
+Some limits come from the chip (QCC3008), the BTM308 module and the build itself, so no firmware change can fix them. Keep them in mind before building a set.
+
+- **Microphone only in hands-free mode.** The mic works only over the Bluetooth hands-free profile (HFP), i.e. for calls and voice chat. While it is active, the headphones play at call quality: mono, 16 kHz (mSBC) or 8 kHz (CVSD). Music quality returns when the call ends.
+- **No microphone over USB.** Over USB the headset is stereo headphones without a mic. A USB mic would only work in a mono 8/16 kHz voice mode; mic plus stereo playback at the same time is not possible on this chip.
+- **USB or Bluetooth, not both.** While a PC has the headset connected over USB, Bluetooth is off. Hold Vol+ and Vol− for 2 s to switch back to Bluetooth while staying plugged in.
+- **Two devices at a time.** Multipoint is limited to two connected devices.
+- **Range.** The module's PCB antenna is small and sits inside the ear cup next to metal parts, so range is limited. A wire of about 60 mm soldered to the module's antenna feed and routed away from metal parts improves it noticeably.
+- **Battery percentage is an estimate.** There is no fuel-gauge chip; the percentage is derived from the battery voltage and moves with load and temperature.
+- **No updates over Bluetooth.** The flash is too small for an update over Bluetooth. Firmware and settings can only be written over the SPI debug header with a CSR USB-SPI programmer and the Windows tools from the Qualcomm ADK.
+
+## Disclaimer
+
+This project is an independent modification for Beyerdynamic headphones and is not affiliated with, endorsed by, or sponsored by Beyerdynamic
+This project involves modification of electronic equipment. The author provides the hardware designs, firmware and documentation "AS IS", without warranty of any kind.
+The author assumes no responsibility for damage to headphones, batteries, electronic components, personal property or persons resulting from the use, modification, manufacture or installation of this project.
+Use and modification of the project is entirely at the your own risk.
+
+## License
 
 This project is available for personal and non-commercial use.
 You are free to study, build and modify the project for your own personal use.

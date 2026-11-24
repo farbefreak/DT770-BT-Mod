@@ -14,6 +14,7 @@ This project provides everything needed to build the modification yourself, incl
 The project is designed to be relatively easy to build. No specialized equipment is required, but basic soldering and mechanical skills are necessary.
 
 
+
 ![alt text](https://github.com/farbefreak/DT770-BT-Mod/blob/main/Documentation/images/HSside.jpg "Headset full")
 
 
@@ -23,7 +24,8 @@ It works with two devices at the same time (multipoint).
 On power-up it reconnects to the two most recently used devices, and a second device can join at any time. If one device pauses and the other starts playing, the switch takes less than a second. Calls and microphone use (Windows, WhatsApp, Siri) always take priority over music.
 
 A log Volume curve is used (−56 dB to 0 dB) making low as well as high volume listing enjoyable. 
-After a pause the audio connection stays open for 30 seconds, so music resumes without delay. The battery level is reported in 1 % steps on iPhone, Android and Windows. The headphones switch off automatically after 15 minutes of silence with a connected device (5 minutes without a connection), but never during music, a call or USB. Prompts are either simple tones or spoken announcements, depending on the profile.
+The battery level is reported in 1 % steps on iPhone, Android and Windows.
+The headphones switch off automatically after 15 minutes of silence with a connected device (5 minutes without a connection).
 
 Connected to a PC via USB, the headphones act as a USB sound card and Bluetooth is switched off. When the PC goes to sleep or the cable is unplugged, Bluetooth comes back and reconnects. On a plain charger they only charge and Bluetooth stays on. 
 
@@ -33,8 +35,21 @@ A RGB LED shows the state:
 - waiting for pairing (Blue flashing)
 - charging (red solid)
 - full (Green solid)
-- low battery (Red flashing)
+- low battery (Red fading)
 - USB (Blue solid).
+
+## Compatibility
+
+The PCB is compatible with all driver impedances down to 16Ω.
+The playback volume will vary but there are no distortions or clipping issues.
+
+| Impedance | Power | Max. Volume (for 96 dB/mW) |
+|---:|---:|---:|
+| 32 Ω | 19 mW | ≈ 109 dB SPL |
+| 48 Ω | 12,7 mW | ≈ 107 dB SPL |
+| 80 Ω | 7,6 mW | ≈ 105 dB SPL |
+| 250 Ω | 2,4 mW | ≈ 100 dB SPL |
+| 600 Ω | 1,0 mW | ≈ 96 dB SPL |
 
 ![alt text](https://github.com/farbefreak/DT770-BT-Mod/blob/main/Documentation/images/front.jpg "PCB")
 ![alt text](https://github.com/farbefreak/DT770-BT-Mod/blob/main/Documentation/images/back.jpg "PCB")
@@ -47,7 +62,7 @@ If you need any assistance or have issue just send me an eMail [farbe.schwarz@gm
 
 ## Why the full firmware is not included
 
-The firmware is based on Qualcomm ADK The ADK source code is "Confidential and Proprietary" therefore i can't redistribute it, so neither the source code nor a finished firmware file can be published here.
+The firmware is based on Qualcomm ADK The ADK source code is "Confidential and Proprietary" therefore I can't redistribute it, so neither the source code nor a finished firmware file can be published here.
 
 ## Minimal configuration
 

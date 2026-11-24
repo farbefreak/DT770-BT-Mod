@@ -73,8 +73,10 @@ Everything here can be configured according to your liking. The current config f
 # Button functions
 The three buttons can be reconfigured. Current setup reacts like this:
 * Upper button -> "single click" Volume increase, "click and hold" Volume increase constantly, "Double click" next title
-* Upper button -> "single click" play/pause, "click and hold" power off/on, "Double click" enter bluetooth peering
+* Middle button -> "single click" play/pause, "Double click" enter bluetooth peering, "hold 5s" power off/on, "hold 10s" power reset
 * Lower button -> "single click" Volume decrease, "click and hold" Volume decrease constantly, "Double click" last title
+* Upper+Lower button -> "single simultaneous click" Changes from Bluetooth to USB-C Audio mode when connected to a USB Data port
+
 
 
 ## Disassembly

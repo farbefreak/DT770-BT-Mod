@@ -70,8 +70,7 @@ Some limits come from the chip (QCC3008), the BTM308 module and the build itself
 - **USB or Bluetooth, not both.** While a PC has the headset connected over USB, Bluetooth is off. Hold Vol+ and Vol− for 2 s to switch back to Bluetooth while staying plugged in.
 - **Two devices at a time.** Multipoint is limited to two connected devices.
 - **Range.** The module's PCB antenna is small and sits inside the ear cup next to metal parts, so range is limited. A wire of about 60 mm soldered to the module's antenna feed and routed away from metal parts improves it noticeably.
-- **Battery percentage is an estimate.** There is no fuel-gauge chip; the percentage is derived from the battery voltage and moves with load and temperature.
-- **No updates over Bluetooth.** The flash is too small for an update over Bluetooth. Firmware and settings can only be written over the SPI debug header with a CSR USB-SPI programmer and the Windows tools from the Qualcomm ADK.
+
 
 ## Disclaimer
 
